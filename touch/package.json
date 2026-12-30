@@ -1,0 +1,40 @@
+{
+  "name": "xadrez",
+  "version": "1.0.0",
+  "description": "Xadrez touch",
+  "author": "Kiyubi Technologies",
+  "private": true,
+  "type": "module",
+  "main": "electron.cjs",
+  "scripts": {
+    "test": "node test.js",
+    "build": "node build.mjs",
+    "desktop": "electron ."
+  },
+  "dependencies": {
+    "@capacitor/core": "7.4.4",
+    "@capacitor/android": "7.4.4",
+    "chess.js": "1.4.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.4.4",
+    "esbuild": "0.25.5",
+    "electron": "45.8.3",
+    "electron-builder": "26.0.12"
+  },
+  "build": {
+    "appId": "com.kiyubi.xadrez",
+    "productName": "Xadrez",
+    "files": [
+      "dist/**",
+      "electron.cjs",
+      "package.json"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
